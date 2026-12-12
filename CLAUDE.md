@@ -53,6 +53,25 @@ the reference documents prevail in case of doubt.
 asked to be reminded of. Bring them up when relevant (e.g. when working on the
 related feature) and at the start of a new work session.
 
+## Orchestrator & The Unlimiter
+
+- The **`orchestrateur`** agent (`.claude/agents/orchestrateur.md`) is the
+  entry point for any global request on this repository. It relays the
+  instructions of the superintendant of The Unlimiter and delegates to the
+  specialised agents of `.claude/agents/`.
+- Instructions from the superintendant are in `.unlimiter/inbox.md` (most
+  recent on top); handled entries are marked with their status and the name
+  of the report.
+- A **report is mandatory** at the end of every work session:
+  `.unlimiter/reports/YYYY-MM-DD_HHMM_<slug>.json` (schema in
+  `.unlimiter/reports/SCHEMA.md`) plus one line at the top of
+  `.unlimiter/reports/INDEX.md`. Never invent a figure: `null` if unknown.
+- Project permissions are in `.claude/settings.json` (all repository tools
+  allowed; force-push and deleting the default branch denied). See
+  `docs/adr/0011-orchestrator-agent-and-unlimiter.md`.
+- The orchestrator does not push: The Unlimiter runner commits, pushes and
+  opens the pull request. No force-push, no history rewriting, no secrets.
+
 ## Project owner context
 
 The project owner is an expert in Django REST and Vue.js and new to mobile

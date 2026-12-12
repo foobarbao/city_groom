@@ -1,0 +1,68 @@
+{
+  "schema": "unlimiter.report/v1",
+  "repo": "city_groom",
+  "agent": "orchestrateur",
+  "date_debut": "2026-12-12T18:11:00+01:00",
+  "date_fin": "2026-12-12T18:15:00+01:00",
+  "declencheur": "superintendant",
+  "consigne": "Install the orchestrator agent, create the inbox and report files, add the CLAUDE.md section and merge the permissions into .claude/settings.json; then survey the repository and file the first report.",
+  "statut": "partiel",
+  "resume": "Inbox, report schema/index, CLAUDE.md section and this survey were created. The orchestrator agent file and .claude/settings.json could NOT be written (writes under .claude/ were denied), so CLAUDE.md points to a file that does not exist yet. The survey is based on reading files only (the shell was denied during the session), so no test, lint or build was run. Stack: Django REST + PostGIS backend, Ionic/Vue customer app and Vue partner portal in an npm monorepo; no specialised agents exist yet.",
+  "actions": [
+    {
+      "type": "doc",
+      "description": "Created the inbox, report schema, report index and this first report.",
+      "fichiers": [
+        ".unlimiter/inbox.md",
+        ".unlimiter/reports/SCHEMA.md",
+        ".unlimiter/reports/INDEX.md",
+        ".unlimiter/reports/2026-12-12_1815_etat-des-lieux.json"
+      ]
+    },
+    {
+      "type": "doc",
+      "description": "Added the section 'Orchestrator & The Unlimiter' to CLAUDE.md and an Unreleased entry to CHANGELOG.md.",
+      "fichiers": ["CLAUDE.md", "CHANGELOG.md"]
+    },
+    {
+      "type": "analyse",
+      "description": "Repository survey from file reading. Stack: monorepo npm workspaces (apps/customer Ionic + Vue + Capacitor, apps/portal partner web portal, packages/ui, packages/api-client generated from OpenAPI, packages/demo-data); backend Django + DRF + PostGIS (apps accounts, core, demo, integrations, lockers, merchants, ...), versioned API /api/v1/ with scoped keys; CI in .github/workflows (backend, frontend, osm-data, seed-hosted-db); hosting Netlify (demo) and Render (api.citypal.fr). 10 ADRs (0001-0010). State: ROADMAP items 1-7 done, 8-13 pending (live activity simulator, real-time tracking, forecasts, catalogue, courier space, merchant pro app). Visible work: locker chooser with map and list, scooter lockers 'coming soon' with interest tracking, CityPal logo and icons, Google sign-in (ADR-0010). Agents: none in .claude/agents/; skills present: neon, neon-postgres. Branches: develop is 4 commits ahead of the default branch; PR #24 (locker chooser) was approved by Alexis for merge into develop.",
+      "fichiers": ["docs/ROADMAP.md", "docs/PRODUCT.md", "package.json", "CHANGELOG.md"]
+    }
+  ],
+  "agents_utilises": [],
+  "modeles": [
+    {"modele": "claude-sonnet-5-5", "tokens_entree": null, "tokens_sortie": null, "cout_usd": null}
+  ],
+  "cout_total_usd": null,
+  "duree_minutes": null,
+  "tests": {
+    "resultat": "non_lance",
+    "details": "Bash was denied during the session; no lint, type check, test or build could be run. Only JSON files were written by hand and not machine-validated."
+  },
+  "branche": "unlimiter/23-lis-et-respecte-le-claude-md-du-d-p-t-mi",
+  "pr": null,
+  "commits": [],
+  "pour_le_superintendant": {
+    "questions": [
+      "CLAUDE.md requires all repository documentation in English, while the instruction gave the agent description and the first inbox entry in French. They were kept verbatim in French and everything else written in English. Should the inbox and reports be in French?",
+      "The repository's default branch is claude/coding-standards-mobile-app-1d66yw, while CLAUDE.md and CONTRIBUTING.md say pull requests go to develop (which is 4 commits ahead). Which branch is the reference, and should the default branch be switched to develop?",
+      "The skills neon and neon-postgres sit in .claude/skills/ but no ADR mentions Neon (ADR-0004 covers hosting). Are they intentional?",
+      "Should the first specialised agents (backend, frontend, QA, docs) be created, and which ones?"
+    ],
+    "blocages": [
+      "Writing .claude/agents/orchestrateur.md and .claude/settings.json was denied (no previous settings.json exists). They must be created by Alexis or by a run with write access to .claude/.",
+      "No shell access in this session: tests, lint and type checks could not be run."
+    ],
+    "decisions_alexis": [
+      "PR #24 (locker chooser) was approved for merge into develop; the map and walking-zoom were not seen in the sandbox and must be checked by Alexis on the hosted version after the merge.",
+      "Open questions 1-14 of docs/PRODUCT.md are still waiting for Alexis (commission, subscriptions, late fee, Android application id and domain, planning connectors, accounts...)."
+    ]
+  },
+  "prochaines_actions": [
+    "Create .claude/agents/orchestrateur.md and .claude/settings.json (denied in this run).",
+    "Run backend and frontend lint, type check and tests to establish a verified baseline, and fix or report any failure.",
+    "Reconcile branches: decide the reference branch, then merge develop (4 commits ahead) and PR #24 as agreed by Alexis.",
+    "Create specialised agents (e.g. backend, frontend, QA) and start roadmap item 8 (live activity simulator), after an ADR if the decision is structural."
+  ]
+}
