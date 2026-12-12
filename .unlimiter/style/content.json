@@ -1,0 +1,702 @@
+{
+  "schema": "unlimiter.content/v1",
+  "repo": "city_groom",
+  "sections": [
+    {
+      "titre": "Écrans — application client CityPal",
+      "type": "ecrans",
+      "elements": [
+        {
+          "titre": "Accueil — « Bonjour, que voulez-vous faire ? »",
+          "resume": "Home: choose a mode (« Faire entretenir » or « Mettre en consigne »), what is in progress (consigne, orders, quotes), « Offres du moment », shops by category, link to the locker map. Route /accueil.",
+          "chemin": "apps/customer/src/views/HomePage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Carte des casiers",
+          "resume": "Map of Grenoble (MapLibre, OpenStreetMap) with the lockers and local businesses, a floating welcome card and a bottom sheet with two tabs. Route /carte.",
+          "chemin": "apps/customer/src/views/MapPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Casiers autour de moi",
+          "resume": "Closest lockers with walking distance and free compartments; one-tap « Déposer maintenant » or « Réserver un créneau ». Position used on the device only. Route /autour.",
+          "chemin": "apps/customer/src/views/NearbyPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Casier",
+          "resume": "Locker page: size picker (Petit, Moyen, Grand, Penderie), drawing of the locker front with the door that swings open, drop-off steps. Route /casiers/:code.",
+          "chemin": "apps/customer/src/views/LockerPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Boutiques — « Quel service cherchez-vous ? »",
+          "resume": "Services first (ironing, resoling…), then partner shops with price and turnaround; search across services and shops; shops grouped by category. Route /boutiques.",
+          "chemin": "apps/customer/src/views/ShopsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Boutique",
+          "resume": "Shop page: partner shops show verified reviews, offers, « Commander », « Écrire au commerçant », « Demander un devis »; other businesses show public information only, never a rating. Route /boutiques/:code.",
+          "chemin": "apps/customer/src/views/ShopPage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Commander",
+          "resume": "Ordering a service or an accepted quote: quantity, drop-off and pickup lockers, round, total and simulated payment; guests can order. Route /commander.",
+          "chemin": "apps/customer/src/views/CheckoutPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Pack semaine",
+          "resume": "Weekly pack: 5 shirts + 2 trousers washed, ironed and folded each week; price by plan, four-week preview, simulated payment. Route /pack.",
+          "chemin": "apps/customer/src/views/PackPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Swap Sport",
+          "resume": "Weekly exchange at one slot and place: collect last week's clean items, drop the dirty ones in the same compartment; subscribers only. Route /swap-sport.",
+          "chemin": "apps/customer/src/views/ExchangePage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Mes commandes",
+          "resume": "Orders with their status tags; « Déposer » opens the order with the locker door already open; collected orders can be rated once. Route /compte/commandes.",
+          "chemin": "apps/customer/src/views/OrdersPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Commande",
+          "resume": "One order: summary and guided drop-off in two steps (open a compartment of the reserved size, put the item in and confirm). Route /compte/commandes/:id.",
+          "chemin": "apps/customer/src/views/OrderPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Noter une boutique",
+          "resume": "Rate a shop 1 to 5 stars with an optional comment, once per collected order (ADR-0008). Route /compte/avis/:order.",
+          "chemin": "apps/customer/src/views/ReviewPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Messages et devis",
+          "resume": "Quotes waiting for an answer, then conversations with partner shops. Route /messages.",
+          "chemin": "apps/customer/src/views/MessagesPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Conversation",
+          "resume": "Chat with a partner shop: messages, photos and quotes; accepting a quote leads to the order screen; merchant replies simulated and labelled. Route /messages/:shop.",
+          "chemin": "apps/customer/src/views/ChatPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Consigne",
+          "resume": "How the consigne works (up to 24 h), « Réserver une consigne », current bookings and history; card announcing the scooter lockers. Route /consigne.",
+          "chemin": "apps/customer/src/views/ConsignePage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Réserver une consigne",
+          "resume": "Booking in steps: locker, when (now or a slot at least 4 h ahead), pickup, size, summary and simulated payment. Route /consigne/reserver.",
+          "chemin": "apps/customer/src/views/ConsigneBookPage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Ma consigne",
+          "resume": "One booking: locker, slot, deadline, next action, and the locker front with the door to open. Route /consigne/:id.",
+          "chemin": "apps/customer/src/views/BookingPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Récupérer ailleurs",
+          "resume": "Transfer of a consigne to another locker by a courier round, within 24 h after drop-off. Route /consigne/:id/transfert.",
+          "chemin": "apps/customer/src/views/TransferPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Casiers à trottinettes — « Votre trottinette, à l’abri »",
+          "resume": "Photo story announcing closed lockers for electric scooters; nothing bookable yet; « Ça m’intéresse ». Route /consigne/trottinettes.",
+          "chemin": "apps/customer/src/views/ScooterLockersPage.vue",
+          "image": "apps/customer/src/assets/scooters/vilnius-scooter-park.jpg",
+          "date": "2026-10-26",
+          "statut": "announced — coming soon (« Bientôt »)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Compte",
+          "resume": "Sign-in (Google when configured, ADR-0010), subscription, orders and reviews to write; guests can still order. Route /compte.",
+          "chemin": "apps/customer/src/views/AccountPage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Abonnements",
+          "resume": "Subscription plans (CityPal Plus, Premium): subscribers pay less for the consigne; placeholder plans. Route /compte/abonnement.",
+          "chemin": "apps/customer/src/views/PlansPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo — placeholder plans (open question)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Notre engagement",
+          "resume": "Ecology and useful digital: cargo bikes, local shops, shared lockers, on your routes, nothing to print, only the essential data. Route /engagement.",
+          "chemin": "apps/customer/src/views/EngagementPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "on hold — draft, not linked",
+          "langue": "fr"
+        },
+        {
+          "titre": "Politique de confidentialité",
+          "resume": "Public privacy page, linked from sign-in and the home screen. Route /confidentialite.",
+          "chemin": "apps/customer/src/views/PrivacyPage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "draft — to be validated",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Écrans — portail partenaires CityPal Pro",
+      "type": "ecrans",
+      "elements": [
+        {
+          "titre": "Démonstration CityPal",
+          "resume": "Portal home: link to the mission, one card per space (customer app, merchant, courier, operator) and where the data comes from. Route /.",
+          "chemin": "apps/portal/src/views/HomePage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Notre mission — « Simplifier la vie en ville. Et la rendre plus verte. »",
+          "resume": "Photo story in full-screen chapters over green Grenoble streets and gardens. Route /mission.",
+          "chemin": "apps/portal/src/views/MissionPage.vue",
+          "image": "apps/portal/src/assets/mission/cours-jean-jaures.jpg",
+          "date": "2026-10-26",
+          "statut": "demo — wording to be reviewed by the owner",
+          "langue": "fr"
+        },
+        {
+          "titre": "Espace commerçant",
+          "resume": "What arrives at the next rounds, what is being processed, revenue and commission, forecast, how the commission decreases; fictitious « Démo · » merchants. Route /commerce/:code.",
+          "chemin": "apps/portal/src/views/MerchantPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Planning",
+          "resume": "Merchant week day by day (courier visits, work to do, handovers), tasks marked done; Google Agenda sync. Route /commerce/:code/planning.",
+          "chemin": "apps/portal/src/views/MerchantAgendaPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo — Google Agenda sync not yet tried with a real account",
+          "langue": "fr"
+        },
+        {
+          "titre": "Connecteurs",
+          "resume": "Every way to bring the planning into the merchant's tools, grouped by kind, with an honest status (works now, simulated, coming). Route /commerce/:code/connecteurs.",
+          "chemin": "apps/portal/src/views/MerchantConnectorsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Tournées (commerçant)",
+          "resume": "For each courier visit (07:00, 14:00, 20:00): items to have ready, then items the courier brings. Route /commerce/:code/tournees.",
+          "chemin": "apps/portal/src/views/MerchantRoundsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Messages (commerçant)",
+          "resume": "Customer requests, answers and quotes (label, price, compartment size) with their status. Route /commerce/:code/messages.",
+          "chemin": "apps/portal/src/views/MerchantMessagesPage.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Avis (commerçant)",
+          "resume": "Rating out of 5, distribution, verified reviews and a public reply to each. Route /commerce/:code/avis.",
+          "chemin": "apps/portal/src/views/MerchantReviewsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Offres",
+          "resume": "Create or edit an offer: photo, title, service type, description, price, locker size, turnaround; hide without deleting. Route /commerce/:code/offres.",
+          "chemin": "apps/portal/src/views/MerchantOffersPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Espace coursier",
+          "resume": "What a cargo-bike partner can expect: rounds per day, items and distance per round, monthly projection, next rounds and map. Route /coursier.",
+          "chemin": "apps/portal/src/views/CourierPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo — indicators awaiting the owner's choice",
+          "langue": "fr"
+        },
+        {
+          "titre": "Feuille de tournée",
+          "resume": "Pick a round, follow the stops in order with what to pick up and drop off, tick each stop. Route /coursier/tournee.",
+          "chemin": "apps/portal/src/views/CourierRoundPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Espace exploitation",
+          "resume": "Volume indicators, network fill rate (overall, per size, per locker), live map and daily orders with forecast. Route /exploitation.",
+          "chemin": "apps/portal/src/views/OperatorPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "À surveiller",
+          "resume": "Alerts: lockers almost full, doors out of service, customers late to collect; each links to the locker or order. Route /exploitation/alertes.",
+          "chemin": "apps/portal/src/views/OperatorAlertsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Casiers du réseau",
+          "resume": "Search, filter by kind of place, sort by fill rate or name. Route /exploitation/casiers.",
+          "chemin": "apps/portal/src/views/OperatorLockersPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Casier (exploitation)",
+          "resume": "Locker front with every door coloured by status and the count per status. Route /exploitation/casiers/:code.",
+          "chemin": "apps/portal/src/views/OperatorLockerPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Commandes du réseau",
+          "resume": "Search and filter orders by status, most recent first. Route /exploitation/commandes.",
+          "chemin": "apps/portal/src/views/OperatorOrdersPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Tournées du réseau",
+          "resume": "Past and planned rounds with stops, items, transfers and distance. Route /exploitation/tournees.",
+          "chemin": "apps/portal/src/views/OperatorRoundsPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Commerces partenaires",
+          "resume": "Rating, orders, revenue, commission and items in progress per partner shop. Route /exploitation/commerces.",
+          "chemin": "apps/portal/src/views/OperatorPartnersPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        },
+        {
+          "titre": "Packs semaine (exploitation)",
+          "resume": "Internal: active packs, volumes and dispatch to partner laundries. Route /exploitation/packs.",
+          "chemin": "apps/portal/src/views/OperatorPacksPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo — internal view",
+          "langue": "fr"
+        },
+        {
+          "titre": "Prévisions",
+          "resume": "Orders per day, items per round and busiest lockers over the next days. Route /exploitation/previsions.",
+          "chemin": "apps/portal/src/views/OperatorForecastPage.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo (simulated data)",
+          "langue": "fr"
+        }
+      ]
+    },
+    {
+      "titre": "Fonctionnalités",
+      "type": "fiches",
+      "elements": [
+        {
+          "titre": "Services de quartier",
+          "resume": "Laundry, dry cleaning, ironing, shoe repair… by Grenoble shops on items left in a locker; standard price or quote (PRODUCT.md §2).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo",
+          "langue": "en"
+        },
+        {
+          "titre": "Parcours casier → coursier → commerce",
+          "resume": "Drop-off locker, cargo-bike round to the merchant, service, return to the pickup locker, notification (PRODUCT.md §4).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo — lockers and orders simulated",
+          "langue": "en"
+        },
+        {
+          "titre": "Consigne",
+          "resume": "Temporary storage up to 24 h, immediate or booked slot (morning, afternoon, evening), transfer to another locker (PRODUCT.md §4b).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo",
+          "langue": "en"
+        },
+        {
+          "titre": "Pack semaine",
+          "resume": "5 shirts + 2 trousers per week; 10 € welcome week price, then 15 € (Premium) / 20 € (Plus) (PRODUCT.md §2 Weekly pack).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo — simulated payment",
+          "langue": "en"
+        },
+        {
+          "titre": "Swap Sport",
+          "resume": "Weekly exchange of clean and dirty sport/office clothes in the same compartment (PRODUCT.md §2).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo",
+          "langue": "en"
+        },
+        {
+          "titre": "Devis et messages",
+          "resume": "Direct chat with photos and quotes for special services (PRODUCT.md §2 Kinds of offers).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "demo — replies simulated",
+          "langue": "en"
+        },
+        {
+          "titre": "Avis vérifiés",
+          "resume": "One rating per collected order; non-partner businesses never rated (ADR-0008).",
+          "chemin": "docs/adr/0008-verified-shop-reviews.md",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "decided",
+          "langue": "en"
+        },
+        {
+          "titre": "Casiers à trottinettes",
+          "resume": "Closed lockers for electric scooters (PRODUCT.md §4d).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "coming soon — vendor study by the owner",
+          "langue": "en"
+        },
+        {
+          "titre": "Espaces partenaires (CityPal Pro)",
+          "resume": "Merchant, courier and operator dashboards; Android pro app for merchants (ADR-0005, ADR-0006).",
+          "chemin": "docs/adr/0005-partner-web-portal.md",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "demo",
+          "langue": "en"
+        },
+        {
+          "titre": "Connexion Google et Google Agenda",
+          "resume": "Google sign-in (ADR-0010) and merchant planning sync (ADR-0009, docs/GOOGLE_SIGN_IN.md).",
+          "chemin": "docs/GOOGLE_SIGN_IN.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "sign-in works; Agenda sync not tried with a real account",
+          "langue": "en"
+        },
+        {
+          "titre": "API v1 pour intégrations",
+          "resume": "One versioned API with scopes for apps and integrations (ADR-0007).",
+          "chemin": "docs/api/README.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "in place",
+          "langue": "en"
+        },
+        {
+          "titre": "Modèle économique",
+          "resume": "Same price as in the shop; commission on the merchant's share, 10 % falling towards 1 % (PRODUCT.md §9).",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "thresholds not defined (open question)",
+          "langue": "en"
+        }
+      ]
+    },
+    {
+      "titre": "Assets de marque",
+      "type": "autre",
+      "elements": [
+        {
+          "titre": "Marque CityPal",
+          "resume": "Master SVG of the mark: white C with a honey leaf on an emerald-to-teal tile.",
+          "chemin": "packages/ui/brand/citypal-mark.svg",
+          "image": "packages/ui/brand/citypal-mark.svg",
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "BrandMark (composant)",
+          "resume": "Same drawing as a Vue component, shown next to the name in the side menu.",
+          "chemin": "packages/ui/src/BrandMark.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Icône d’application 512 px",
+          "resume": "Home-screen icon generated from the mark by scripts/build-brand-icons.cjs.",
+          "chemin": "apps/customer/public/icon-512.png",
+          "image": "apps/customer/public/icon-512.png",
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Favicon",
+          "resume": "Favicon of the customer app.",
+          "chemin": "apps/customer/public/favicon.svg",
+          "image": "apps/customer/public/favicon.svg",
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Manifeste web",
+          "resume": "PWA manifest: name, tagline, theme colour #0e7a5c.",
+          "chemin": "apps/customer/public/manifest.webmanifest",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Jetons de thème",
+          "resume": "All colour, glass, aurora, radius, motion and font tokens, light and dark.",
+          "chemin": "packages/ui/src/theme.css",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Dessin de casier",
+          "resume": "Locker front drawing with the highlighted door swinging open.",
+          "chemin": "packages/ui/src/LockerFront.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Histoires photo",
+          "resume": "Shared photo-story backdrop and credits.",
+          "chemin": "packages/ui/src/StoryBackdrop.vue",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Cartes promotion",
+          "resume": "Gradient promotion cards (honey, green, coral) with sheen.",
+          "chemin": "apps/customer/src/components/PromoCard.vue",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Photos — mission",
+          "resume": "Eight credited Wikimedia Commons photos of green Grenoble (credits in missionPhotos.ts).",
+          "chemin": "apps/portal/src/data/missionPhotos.ts",
+          "image": "apps/portal/src/assets/mission/jardin-de-ville-hotel-de-ville.jpg",
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Photos — trottinettes",
+          "resume": "Four credited Wikimedia Commons photos (credits in scooterPhotos.ts).",
+          "chemin": "apps/customer/src/data/scooterPhotos.ts",
+          "image": "apps/customer/src/assets/scooters/frankfurt-lockers.jpg",
+          "date": "2026-10-26",
+          "statut": "in use",
+          "langue": null
+        },
+        {
+          "titre": "Écran de démarrage Android",
+          "resume": "Capacitor splash image (default asset).",
+          "chemin": "apps/customer/android/app/src/main/res/drawable/splash.png",
+          "image": "apps/customer/android/app/src/main/res/drawable/splash.png",
+          "date": "2026-10-25",
+          "statut": "Capacitor default — not branded",
+          "langue": null
+        },
+        {
+          "titre": "Bannière Unlimiter",
+          "resume": "Hand-drawn entry banner for The Unlimiter.",
+          "chemin": ".unlimiter/style/images/hero.svg",
+          "image": ".unlimiter/style/images/hero.svg",
+          "date": "2026-12-12",
+          "statut": "drawn for The Unlimiter — not owner-approved",
+          "langue": null
+        }
+      ]
+    },
+    {
+      "titre": "Documents de référence",
+      "type": "pages",
+      "elements": [
+        {
+          "titre": "Design — CityPal apps",
+          "resume": "Visual direction, navigation, tokens, charts and brand.",
+          "chemin": "docs/DESIGN.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "living document",
+          "langue": "en"
+        },
+        {
+          "titre": "Product — CityPal",
+          "resume": "Vision, scope, actors, flows, business model, reminders, open questions.",
+          "chemin": "docs/PRODUCT.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "living document",
+          "langue": "en"
+        },
+        {
+          "titre": "Roadmap",
+          "resume": "Iterations: done, in progress, next.",
+          "chemin": "docs/ROADMAP.md",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "living document",
+          "langue": "en"
+        },
+        {
+          "titre": "Demo",
+          "resume": "Hosted demo contents, real vs fictitious data.",
+          "chemin": "docs/DEMO.md",
+          "image": null,
+          "date": "2026-10-25",
+          "statut": "living document",
+          "langue": "en"
+        },
+        {
+          "titre": "Lockers",
+          "resume": "Locker research, simulated sizes, layouts, events.",
+          "chemin": "docs/LOCKERS.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "living document",
+          "langue": "en"
+        },
+        {
+          "titre": "Politique de confidentialité (brouillon)",
+          "resume": "User-facing privacy policy draft.",
+          "chemin": "docs/legal/privacy-policy.fr.md",
+          "image": null,
+          "date": "2026-10-26",
+          "statut": "draft",
+          "langue": "fr"
+        }
+      ]
+    }
+  ]
+}
