@@ -68,6 +68,8 @@ related feature) and at the start of a new work session.
   `.unlimiter/reports/INDEX.md`. Never invent a figure: `null` if unknown.
 - The orchestrator does not push: The Unlimiter runner commits, pushes and
   opens the pull request. No force-push, no history rewriting, no secrets.
+- Project permissions are in `.claude/settings.json`; the decision is
+  recorded in ADR-0011.
 
 ## Project owner context
 
