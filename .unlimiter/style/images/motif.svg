@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="CityPal repeatable pattern">
+  <!-- Repeatable tile (160 px) for The Unlimiter. Very low contrast and
+       sparse on purpose ("pas trop coloré", no scattered colour spots:
+       docs/DESIGN.md): a hairline grid echoing the locker doors
+       (packages/ui/src/LockerFront.vue), the leaf of the CityPal mark
+       (packages/ui/brand/citypal-mark.svg) once in emerald and once in honey,
+       and two teal dots for the "digital" touch. Edges line up so the tile
+       repeats seamlessly. -->
+  <path d="M0 0.5H160M0.5 0V160" fill="none" stroke="#0e7a5c" stroke-opacity="0.06" stroke-width="1"/>
+  <g transform="translate(30 28)">
+    <path d="M0 20C-1 12 4 6 12 5C12.6 13 8 19 0 20Z" fill="#0e7a5c" fill-opacity="0.08"/>
+    <path d="M1.4 18.6Q5.6 13 10.2 7.4" stroke="#0e7a5c" stroke-opacity="0.12" stroke-width="1" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(108 106)">
+    <path d="M0 20C-1 12 4 6 12 5C12.6 13 8 19 0 20Z" fill="#e8c468" fill-opacity="0.18"/>
+    <path d="M1.4 18.6Q5.6 13 10.2 7.4" stroke="#8a6414" stroke-opacity="0.14" stroke-width="1" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="120" cy="40" r="1.6" fill="#12808a" fill-opacity="0.16"/>
+  <circle cx="40" cy="120" r="1.6" fill="#12808a" fill-opacity="0.16"/>
+</svg>

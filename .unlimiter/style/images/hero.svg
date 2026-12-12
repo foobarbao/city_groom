@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="CityPal : le compagnon des citadins, services de quartier et consigne">
+  <!-- Entry banner for The Unlimiter, drawn by hand from the real CityPal
+       sources: tokens of packages/ui/src/theme.css, the mark of
+       packages/ui/brand/citypal-mark.svg, the locker colours (token cg-locker-*)
+       with the "door that opens for you" in honey (docs/DESIGN.md "Show,
+       don't explain"), a cargo-bike courier and a tram line (docs/PRODUCT.md,
+       Grenoble), the ridge of the Bastille seen from Cours Jean Jaurès
+       (photo apps/portal/src/assets/mission/cours-jean-jaures.jpg).
+       Text: app.name and app.tagline of apps/customer/src/i18n/fr.ts. -->
+  <defs>
+    <radialGradient id="h1" cx="0.2" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#14a073" stop-opacity="0.22"/>
+      <stop offset="0.7" stop-color="#14a073" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h2" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#1496a5" stop-opacity="0.16"/>
+      <stop offset="0.7" stop-color="#1496a5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1fa67d"/>
+      <stop offset="0.55" stop-color="#0e7a5c"/>
+      <stop offset="1" stop-color="#12808a"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e7a5c" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0e7a5c" stop-opacity="0.02"/>
+    </linearGradient>
+    <style>
+      .t{font-family:"Inter Variable","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+      @keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(3%,2%) scale(1.05)}100%{transform:translate(-2%,3%) scale(.98)}}
+      @keyframes door{0%,55%{transform:scaleX(1)}75%,100%{transform:scaleX(.35)}}
+      .aurora{animation:drift 30s ease-in-out infinite alternate;transform-origin:50% 30%}
+      .door{animation:door 6s cubic-bezier(.2,.8,.2,1) infinite alternate;transform-box:fill-box;transform-origin:left center}
+      @media (prefers-reduced-motion:reduce){.aurora,.door{animation:none}}
+    </style>
+  </defs>
+
+  <!-- ground + aurora -->
+  <rect width="1200" height="420" fill="#f3f7f5"/>
+  <g class="aurora">
+    <rect x="-120" y="-60" width="1440" height="540" fill="url(#h1)"/>
+    <rect x="-120" y="-60" width="1440" height="540" fill="url(#h2)"/>
+  </g>
+
+  <!-- Bastille ridge, soft -->
+  <path d="M420 352 C520 330 600 260 660 230 C690 215 700 210 720 200 C760 190 790 160 830 150 C870 140 900 170 940 168 C990 165 1020 130 1070 140 C1120 150 1160 190 1200 205 V352 H420Z" fill="url(#ridge)"/>
+
+  <!-- tram line -->
+  <path d="M0 352 H1200" stroke="#12808a" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M0 362 H1200" stroke="#12808a" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="2 10"/>
+
+  <!-- brand block -->
+  <g transform="translate(72 92)">
+    <rect width="64" height="64" rx="16" fill="url(#tile)"/>
+    <path d="M41.5 23.4A15 15 0 1 0 41.5 42.6" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M41.5 23.4C40.6 16.4 44.8 11.6 52.4 11C52.8 18.6 48.6 23.6 41.5 23.4Z" fill="#e8c468"/>
+    <path d="M42.8 22.1Q46.6 17.2 50.4 13.4" fill="none" stroke="#8a6414" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+    <text x="84" y="46" class="t" font-size="40" font-weight="700" fill="#17322b" letter-spacing="-0.4">CityPal</text>
+    <text x="0" y="122" class="t" font-size="30" font-weight="700" fill="#17322b" letter-spacing="-0.3">Le compagnon des citadins</text>
+    <text x="0" y="160" class="t" font-size="20" font-weight="400" fill="#5b6f69">Services de quartier et consigne · Grenoble</text>
+    <!-- status-tag style pill (styles.css .pill) -->
+    <g transform="translate(0 190)">
+      <rect width="150" height="26" rx="6" fill="#0e7a5c" fill-opacity="0.11" stroke="#0e7a5c" stroke-opacity="0.22"/>
+      <text x="12" y="18" class="t" font-size="13" font-weight="600" fill="#0e7a5c">Livré à vélo cargo</text>
+    </g>
+  </g>
+
+  <!-- locker (LockerFront colours), frosted card behind -->
+  <g transform="translate(700 92)">
+    <rect x="-18" y="-18" width="232" height="278" rx="14" fill="#ffffff" fill-opacity="0.6" stroke="#ffffff" stroke-opacity="0.7"/>
+    <rect width="196" height="242" rx="10" fill="#e4e9d9"/>
+    <g fill="#fffdf6" stroke="#cdd6c2" stroke-width="1.5">
+      <rect x="12" y="12" width="80" height="50" rx="4"/>
+      <rect x="12" y="70" width="80" height="50" rx="4"/>
+      <rect x="12" y="128" width="80" height="102" rx="4"/>
+      <rect x="104" y="12" width="80" height="34" rx="4"/>
+      <rect x="104" y="54" width="80" height="34" rx="4"/>
+      <rect x="104" y="96" width="80" height="34" rx="4"/>
+      <rect x="104" y="180" width="80" height="50" rx="4"/>
+    </g>
+    <!-- screen panel -->
+    <rect x="22" y="22" width="22" height="14" rx="2" fill="#12808a" fill-opacity="0.55"/>
+    <!-- the door that opens for you: honey -->
+    <rect x="104" y="138" width="80" height="34" rx="4" fill="#f7edcf" stroke="#8a6414" stroke-opacity="0.5"/>
+    <rect class="door" x="104" y="138" width="80" height="34" rx="4" fill="#e8c468" stroke="#8a6414" stroke-width="1.5"/>
+    <circle cx="176" cy="155" r="2.4" fill="#8a6414"/>
+  </g>
+
+  <!-- cargo bike courier, line drawing in emerald -->
+  <g transform="translate(960 262)" fill="none" stroke="#0e7a5c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="20" cy="62" r="20"/>
+    <circle cx="148" cy="62" r="20"/>
+    <rect x="0" y="10" width="62" height="34" rx="6" fill="#e0f1e9"/>
+    <path d="M44 62 H96 L118 24 M96 62 L82 30 H112 M118 24 L148 62 M118 24 L122 10 H134"/>
+    <path d="M82 30 L74 20 H90"/>
+    <path d="M18 27 C22 20 30 18 36 22" stroke="#e8c468"/>
+  </g>
+</svg>
