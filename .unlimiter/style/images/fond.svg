@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="CityPal page background: pale green-white ground with a soft emerald and teal aurora">
+  <!-- Page background for The Unlimiter, hand-drawn after the CityPal theme
+       (packages/ui/src/theme.css): token cg-ground #f3f7f5 and the "aurora"
+       radial gradients of ion-app::before (token cg-aurora-1 rgb(20 160 115 / 16%)
+       at 22% 20%, token cg-aurora-2 rgb(20 150 165 / 12%) at 80% 30%). -->
+  <defs>
+    <radialGradient id="a1" cx="0.22" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#14a073" stop-opacity="0.16"/>
+      <stop offset="0.7" stop-color="#14a073" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a2" cx="0.8" cy="0.3" r="0.48">
+      <stop offset="0" stop-color="#1496a5" stop-opacity="0.12"/>
+      <stop offset="0.7" stop-color="#1496a5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f7f5"/>
+      <stop offset="1" stop-color="#fbfdfc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#g)"/>
+  <rect width="1440" height="900" fill="url(#a1)"/>
+  <rect width="1440" height="900" fill="url(#a2)"/>
+</svg>
