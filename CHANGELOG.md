@@ -9,6 +9,9 @@ Versioning: [SemVer](https://semver.org/).
 
 ### Added
 
+- Orchestrator setup for The Unlimiter: `.unlimiter/` inbox, report schema
+  (`unlimiter.report/v1`), report index and first repository survey, and a
+  section in `CLAUDE.md`.
 - Locker choice redesigned: a map beside a list panel built like the side
   menu (folding by kind of place, icons, free compartments), search and a
   "Près de moi" button instead of the row of place chips; tapping a locker
