@@ -1,0 +1,63 @@
+{
+  "schema": "unlimiter.report/v1",
+  "repo": "city_groom",
+  "agent": "orchestrateur",
+  "date_debut": "2026-12-12T18:20:00+01:00",
+  "date_fin": "2026-12-12T18:28:00+01:00",
+  "declencheur": "alexis",
+  "consigne": "Open PR #25 (orchestrator setup) approved by Alexis: carry it out, i.e. finish the parts the first run could not write.",
+  "statut": "termine",
+  "resume": "Created the orchestrateur sub-agent and .claude/settings.json that the first run (PR #25) could not write, and recorded the decision in ADR-0011. Bash deny rules only match command text, so they are a guardrail; GitHub branch protection remains the real safeguard. No lint, type check or test was run because no application code changed; settings.json was validated as JSON.",
+  "actions": [
+    {
+      "type": "agent",
+      "description": "Created the orchestrateur sub-agent (model opus, no tools field so it inherits all tools; French description kept verbatim, prompt in English).",
+      "fichiers": [".claude/agents/orchestrateur.md"]
+    },
+    {
+      "type": "config",
+      "description": "Created project permissions: allow Bash, Read, Edit, Write, Glob, Grep, NotebookEdit, Agent; deny force-push forms and deletion of the default branch. No previous settings.json existed, so nothing was removed.",
+      "fichiers": [".claude/settings.json"]
+    },
+    {
+      "type": "doc",
+      "description": "Added ADR-0011, a CHANGELOG entry, a pointer in CLAUDE.md, this report, and corrected the status of the first report in INDEX.md (termine -> partiel, as written in the report itself).",
+      "fichiers": [
+        "docs/adr/0011-orchestrator-agent-and-unlimiter-reports.md",
+        "CHANGELOG.md",
+        "CLAUDE.md",
+        ".unlimiter/reports/INDEX.md",
+        ".unlimiter/reports/2026-12-12_1828_finalisation-orchestrateur.json"
+      ]
+    }
+  ],
+  "agents_utilises": [],
+  "modeles": [
+    {"modele": "claude-opus-5-5", "tokens_entree": null, "tokens_sortie": null, "cout_usd": null}
+  ],
+  "cout_total_usd": null,
+  "duree_minutes": null,
+  "tests": {
+    "resultat": "non_lance",
+    "details": "Only configuration and documentation changed; lint, type check and tests were not run. .claude/settings.json was validated with python -m json.tool. The permission rules were not exercised in a live Claude Code session."
+  },
+  "branche": "unlimiter/50-open-pr-25-lis-et-respecte-le-claude-md",
+  "pr": null,
+  "commits": ["241b4ec", "2c9709a", "35f6929"],
+  "pour_le_superintendant": {
+    "questions": [
+      "Should GitHub branch protection be enabled on the default branch (no force-push, no deletion)? The settings.json deny rules can be bypassed by equivalent command forms.",
+      "Which branch is the reference (default branch claude/coding-standards-mobile-app-1d66yw or develop)? If it changes, the deny rules in .claude/settings.json must be updated.",
+      "Which specialised agents should be created first (backend, frontend, QA, docs)?"
+    ],
+    "blocages": [],
+    "decisions_alexis": [
+      "This branch is built on top of PR #25 and contains its commit: merging this pull request makes PR #25 redundant (it can be closed)."
+    ]
+  },
+  "prochaines_actions": [
+    "Run backend and frontend lint, type check and tests to establish a verified baseline.",
+    "Reconcile branches (reference branch, develop, PR #24) as decided by Alexis.",
+    "Create the first specialised agents once Alexis chooses them, and list them in the orchestrator prompt."
+  ]
+}
