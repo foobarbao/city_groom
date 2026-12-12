@@ -66,6 +66,9 @@ related feature) and at the start of a new work session.
   `.unlimiter/reports/YYYY-MM-DD_HHMM_<slug>.json` (schema in
   `.unlimiter/reports/SCHEMA.md`) plus one line at the top of
   `.unlimiter/reports/INDEX.md`. Never invent a figure: `null` if unknown.
+- Project permissions are in `.claude/settings.json` (all repository tools
+  allowed; force-push and deleting the default branch denied). See
+  `docs/adr/0011-orchestrator-agent-and-unlimiter.md`.
 - The orchestrator does not push: The Unlimiter runner commits, pushes and
   opens the pull request. No force-push, no history rewriting, no secrets.
 
