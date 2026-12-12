@@ -1,0 +1,168 @@
+{
+  "schema": "unlimiter.style/v1",
+  "repo": "city_groom",
+  "nom_app": "CityPal",
+  "accroche": "Le compagnon des citadins : services de quartier et consigne",
+  "langue": "fr",
+  "ambiance": {
+    "mots_cles": [
+      "vert",
+      "écologique",
+      "accueillant",
+      "numérique",
+      "raffiné",
+      "verre dépoli",
+      "aurore émeraude",
+      "Grenoble",
+      "vélo cargo",
+      "casiers"
+    ],
+    "description": "One family of greens (emerald to teal) on a pale green-white ground, deep green ink, frosted-glass cards over a slow emerald and teal aurora; colour only carries meaning (honey promotions and 'to do', status tints). Owner's brief 2026-10-25: ecological, welcoming, tech and digital, lively with light animation, not colourful in every direction, refined.",
+    "ton": "French, vouvoiement, short and reassuring, sentence case; honest about the demo ('(simulé)', 'Réponse simulée')."
+  },
+  "palette": {
+    "fond": "#f3f7f5",
+    "surface": "#fbfdfc",
+    "texte": "#17322b",
+    "texte_secondaire": "#5b6f69",
+    "accent": "#0e7a5c",
+    "accent2": "#12808a",
+    "succes": "#0e7a5c",
+    "alerte": "#8a6414"
+  },
+  "typo": {
+    "titres": {
+      "famille": "Inter Variable",
+      "fallback": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "graisse": "700"
+    },
+    "texte": {
+      "famille": "Inter Variable",
+      "fallback": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "graisse": "400"
+    }
+  },
+  "formes": {
+    "rayon_px": 14,
+    "bordures": "No visible borders: hairline inner edge inset 0 0 0 1px rgb(255 255 255 / 70%); radii 14 / 10 / 8 px, 6 px status tags, pills only for chips and counters",
+    "ombres": "0 2px 10px rgb(15 60 45 / 6%), inset 0 0 0 1px rgb(255 255 255 / 70%); hover 0 12px 28px rgb(15 60 45 / 11%)"
+  },
+  "motifs": {
+    "fond_image": ".unlimiter/style/images/fond.svg",
+    "texture": ".unlimiter/style/images/motif.svg",
+    "animations": [
+      "cg-drift: aurora drifts, 30s ease-in-out infinite alternate",
+      "cg-rise: blocks rise in (10px, fade), 0.45s, 40ms stagger",
+      "hover lift translateY(-2px), press scale(0.985), 0.32s cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "cg-sheen: sheen across promotion cards, 6s infinite",
+      "locker door swings open",
+      "photo stories cross-fade with slow zoom",
+      "all off under prefers-reduced-motion"
+    ]
+  },
+  "logo": "packages/ui/brand/citypal-mark.svg",
+  "images": [
+    {
+      "chemin": ".unlimiter/style/images/hero.svg",
+      "role": "hero",
+      "legende": "Entry banner hand-drawn for The Unlimiter: mark, tagline, locker with the honey door, cargo bike, tram line, Bastille ridge"
+    },
+    {
+      "chemin": ".unlimiter/style/images/fond.svg",
+      "role": "texture",
+      "legende": "Page background: pale green-white ground with the emerald and teal aurora (theme.css)"
+    },
+    {
+      "chemin": ".unlimiter/style/images/motif.svg",
+      "role": "texture",
+      "legende": "Sparse repeatable pattern: locker hairline grid, the mark's leaf, teal dots"
+    },
+    {
+      "chemin": "packages/ui/brand/citypal-mark.svg",
+      "role": "illustration",
+      "legende": "CityPal mark: white C sprouting a honey leaf on an emerald-to-teal tile"
+    },
+    {
+      "chemin": "apps/customer/public/icon-512.png",
+      "role": "illustration",
+      "legende": "Home-screen icon 512 px generated from the mark"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/cours-jean-jaures.jpg",
+      "role": "illustration",
+      "legende": "Tram tracks on Cours Jean Jaurès towards Bastille, Grenoble — DimiTalen, CC0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/jardin-de-ville-hotel-de-ville.jpg",
+      "role": "illustration",
+      "legende": "Jardin de Ville, Grenoble — Guilhem Vellut, CC BY 2.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/ile-verte-tram.jpg",
+      "role": "illustration",
+      "legende": "Île Verte (tramway de Grenoble) — Kyro, CC BY 3.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-canal.jpg",
+      "role": "illustration",
+      "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/jardin-de-ville-palmiers.jpg",
+      "role": "illustration",
+      "legende": "Jardin de Ville, Grenoble — Guilhem Vellut, CC BY 2.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-jardin.jpg",
+      "role": "illustration",
+      "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/jardin-de-ville-massifs.jpg",
+      "role": "illustration",
+      "legende": "Grenoble Jardin de Ville — Zairon, CC BY-SA 4.0"
+    },
+    {
+      "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-allee.jpg",
+      "role": "illustration",
+      "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0"
+    },
+    {
+      "chemin": "apps/customer/src/assets/scooters/vilnius-scooter-park.jpg",
+      "role": "illustration",
+      "legende": "Electric kick scooter, Vilnius — Андрей Романенко, CC BY-SA 4.0 (idea, not CityPal equipment)"
+    },
+    {
+      "chemin": "apps/customer/src/assets/scooters/frankfurt-lockers.jpg",
+      "role": "illustration",
+      "legende": "Bicycle lockers, Frankfurt — Alexis Jazz, CC BY 4.0 (idea, not CityPal equipment)"
+    }
+  ],
+  "vocabulaire": {
+    "accueil": "Bonjour — Que voulez-vous faire ?",
+    "boutons": {
+      "continuer": "Continuer",
+      "confirmer": "Confirmer",
+      "annuler": "Annuler",
+      "retour": "Retour",
+      "voir_tout": "Tout voir",
+      "rechercher": "Rechercher",
+      "reessayer": "Réessayer",
+      "deposer": "Déposer maintenant",
+      "reserver": "Réserver un créneau",
+      "reserver_consigne": "Réserver une consigne",
+      "promo": "J’en profite",
+      "interet": "Ça m’intéresse",
+      "payer": "Payer {price} (simulé)",
+      "carte": "Voir la carte des casiers",
+      "localiser": "Me localiser",
+      "connexion": "Se connecter"
+    }
+  },
+  "css_variables": {
+    "--u-bg": "#f3f7f5",
+    "--u-surface": "#fbfdfc",
+    "--u-text": "#17322b",
+    "--u-accent": "#0e7a5c"
+  }
+}
