@@ -1,0 +1,92 @@
+{
+  "schema": "unlimiter.style/v1",
+  "repo": "city_groom",
+  "nom_app": "CityPal",
+  "accroche": "Le compagnon des citadins : services de quartier et consigne",
+  "langue": "fr",
+  "ambiance": {
+    "mots_cles": ["écologique", "accueillant", "numérique", "vivant", "raffiné", "sobre", "Grenoble", "vélo cargo", "casiers connectés"],
+    "description": "One family of greens (emerald for actions, a teal touch for the digital side) on a pale green-white ground; frosted glass cards over one slow emerald and teal aurora; warm honey kept for promotions and 'to do' cues only; real photos of green Grenoble gardens and tram lines in the photo stories. Owner's brief (docs/DESIGN.md, 2026-10-25): stay in the green; ecological, welcoming, but also tech and digital; lively, with animation; not colourful in every direction; refined.",
+    "ton": "French, formal 'vous', short concrete sentences; the service does the work ('Déposez, on s’occupe du reste.'); plain greeting ('Bonjour {name}', 'Que voulez-vous faire ?'); demo data always labelled ('Démonstration : …')."
+  },
+  "palette": {
+    "fond": "#f3f7f5",
+    "surface": "#fbfdfc",
+    "texte": "#17322b",
+    "texte_secondaire": "#5b6f69",
+    "accent": "#0e7a5c",
+    "accent2": "#12808a",
+    "succes": "#0e7a5c",
+    "alerte": "#8a6414"
+  },
+  "typo": {
+    "titres": {
+      "famille": "Inter Variable",
+      "fallback": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "graisse": "700"
+    },
+    "texte": {
+      "famille": "Inter Variable",
+      "fallback": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "graisse": "400"
+    }
+  },
+  "formes": {
+    "rayon_px": 14,
+    "bordures": "Almost none: hairline inner edge (inset 0 0 0 1px rgb(255 255 255 / 70%)); 1px #cdd6c2 on inputs; radii 14 / 10 / 8 px, 6 px status tags, pills only for chips and counters",
+    "ombres": "Soft green-tinted: 0 2px 10px rgb(15 60 45 / 6%); hover 0 12px 28px rgb(15 60 45 / 11%); no drop shadow on buttons"
+  },
+  "motifs": {
+    "fond_image": ".unlimiter/style/images/fond.svg",
+    "texture": ".unlimiter/style/images/motif.svg",
+    "animations": [
+      "cg-drift: aurora drifts slowly, 30 s, ease-in-out, alternate",
+      "cg-rise: blocks rise 10 px and fade in, 0.45 s, 40 ms stagger",
+      "cg-sheen: light sheen crosses promotion cards every 6 s",
+      "card lift: translateY(-2px) on hover, scale(0.985) when pressed, 0.32 s cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "swing: highlighted locker door swings open, 3.2 s",
+      "all motion off under prefers-reduced-motion"
+    ]
+  },
+  "logo": "packages/ui/brand/citypal-mark.svg",
+  "images": [
+    { "chemin": ".unlimiter/style/images/hero.svg", "role": "hero", "legende": "Entry banner drawn for The Unlimiter: CityPal mark, tagline and a locker with its honey door opening (not owner-approved)" },
+    { "chemin": ".unlimiter/style/images/fond.svg", "role": "texture", "legende": "Page background: pale green-white ground with the emerald and teal aurora of theme.css" },
+    { "chemin": ".unlimiter/style/images/motif.svg", "role": "texture", "legende": "Repeatable 96 px tile: locker doors and the honey leaf of the mark" },
+    { "chemin": "apps/customer/public/icon-512.png", "role": "illustration", "legende": "CityPal app icon (512 px), generated from the mark by scripts/build-brand-icons.cjs" },
+    { "chemin": "apps/portal/src/assets/mission/cours-jean-jaures.jpg", "role": "illustration", "legende": "Tram tracks on Cours Jean Jaurès towards the Bastille, Grenoble — DimiTalen, CC0" },
+    { "chemin": "apps/portal/src/assets/mission/jardin-de-ville-hotel-de-ville.jpg", "role": "illustration", "legende": "Jardin de Ville, Grenoble — Guilhem Vellut, CC BY 2.0" },
+    { "chemin": "apps/portal/src/assets/mission/ile-verte-tram.jpg", "role": "illustration", "legende": "Île Verte tram stop, Grenoble — Kyro, CC BY 3.0" },
+    { "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-canal.jpg", "role": "illustration", "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0" },
+    { "chemin": "apps/portal/src/assets/mission/jardin-de-ville-palmiers.jpg", "role": "illustration", "legende": "Jardin de Ville, Grenoble — Guilhem Vellut, CC BY 2.0" },
+    { "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-jardin.jpg", "role": "illustration", "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0" },
+    { "chemin": "apps/portal/src/assets/mission/jardin-de-ville-massifs.jpg", "role": "illustration", "legende": "Jardin de Ville flower beds, Grenoble — Zairon, CC BY-SA 4.0" },
+    { "chemin": "apps/portal/src/assets/mission/caserne-de-bonne-allee.jpg", "role": "illustration", "legende": "Jardin de la Caserne de Bonne, Grenoble — Guilhem Vellut, CC BY 2.0" },
+    { "chemin": "apps/customer/src/assets/scooters/frankfurt-lockers.jpg", "role": "illustration", "legende": "Bicycle lockers, Frankfurt (illustrates the idea, not CityPal equipment) — Alexis Jazz, CC BY 4.0" },
+    { "chemin": "apps/customer/src/assets/scooters/vilnius-scooter-park.jpg", "role": "illustration", "legende": "Electric kick scooter, Vilnius (illustrates the idea) — Андрей Романенко, CC BY-SA 4.0" }
+  ],
+  "vocabulaire": {
+    "accueil": "Bonjour — Que voulez-vous faire ?",
+    "boutons": {
+      "continuer": "Continuer",
+      "confirmer": "Confirmer",
+      "annuler": "Annuler",
+      "reessayer": "Réessayer",
+      "commander": "Commander",
+      "devis": "Demander un devis",
+      "contacter": "Écrire au commerçant",
+      "deposer": "Déposer maintenant",
+      "reserver": "Réserver un créneau",
+      "promo": "J’en profite",
+      "interet": "Ça m’intéresse",
+      "voir_casier": "Voir le casier",
+      "tout_voir": "Tout voir"
+    }
+  },
+  "css_variables": {
+    "--u-bg": "#f3f7f5",
+    "--u-surface": "#fbfdfc",
+    "--u-text": "#17322b",
+    "--u-accent": "#0e7a5c"
+  }
+}
