@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "NotebookEdit",
+      "Agent"
+    ],
+    "deny": [
+      "Bash(git push --force *)",
+      "Bash(git push --force-with-lease *)",
+      "Bash(git push -f *)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f *)",
+      "Bash(git push * -f)",
+      "Bash(git push * +*)",
+      "Bash(git push * --delete *claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git push * -d *claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git push * :claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git push * :refs/heads/claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git branch -d claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git branch -D claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(git branch --delete *claude/coding-standards-mobile-app-1d66yw*)",
+      "Bash(gh api *refs/heads/claude/coding-standards-mobile-app-1d66yw*)"
+    ]
+  }
+}
