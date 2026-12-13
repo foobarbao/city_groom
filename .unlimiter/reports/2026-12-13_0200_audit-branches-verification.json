@@ -1,0 +1,29 @@
+{
+  "schema": "unlimiter.report/v1",
+  "repo": "city_groom",
+  "agent": "orchestrateur",
+  "date_debut": "2026-12-13T01:58:00+01:00",
+  "date_fin": "2026-12-13T02:05:00+01:00",
+  "declencheur": "alexis",
+  "consigne": "Read-only audit of the branches ahead of claude/coding-standards-mobile-app-1d66yw (unlimiter/64, 54, 50, 35, 23 and others), file-content comparison, special attention to unlimiter/23.",
+  "statut": "termine",
+  "resume": "The same audit was already merged as docs/audits/2026-12-12-branch-audit.md (#30). Its findings were re-checked by file comparison against the default branch head (08b0938) and are confirmed; no new audit document was written to avoid a duplicate.",
+  "actions": [
+    {"type": "analyse", "description": "Re-compared every file of unlimiter/23, 35, 50, 54, 64 with the default branch: 54 and 64 are byte-identical, 23 is an earlier state (SCHEMA.md and the survey report identical; inbox, INDEX, CHANGELOG, CLAUDE.md lack later PR #25 lines), 50 and 35 are superseded duplicates.", "fichiers": []},
+    {"type": "doc", "description": "Session report and index line.", "fichiers": [".unlimiter/reports/2026-12-13_0200_audit-branches-verification.json", ".unlimiter/reports/INDEX.md"]}
+  ],
+  "agents_utilises": [],
+  "modeles": [{"modele": "claude-sonnet-5-5", "tokens_entree": null, "tokens_sortie": null, "cout_usd": null}],
+  "cout_total_usd": null,
+  "duree_minutes": null,
+  "tests": {"resultat": "non_lance", "details": "Documentation only; no code run."},
+  "branche": "unlimiter/270-6-branches-ahead-of-claude-coding-standa",
+  "pr": null,
+  "commits": [],
+  "pour_le_superintendant": {
+    "questions": ["Which branch is the real integration branch (develop vs the current default)?", "Delete the superseded unlimiter/23, 35, 50, 54, 64 branches?"],
+    "blocages": [],
+    "decisions_alexis": []
+  },
+  "prochaines_actions": ["Review f49a925 (#24) on develop, ccr-5513c7dc-uzfunj and claude/exciting-galileo-6gqpyo for content missing from the default branch."]
+}
